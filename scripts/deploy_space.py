@@ -38,7 +38,7 @@ GRADIO_CODE = ["app.py", "tumorseg/__init__.py", "tumorseg/data.py", "tumorseg/m
 STATIC_CODE = {"web/index.html": "index.html", "web/app.js": "app.js", "web/scan.js": "scan.js",
                "web/style.css": "style.css"}
 RESULTS = ["results/summary.json", "results/per_patient.csv", "results/worst_cases.png"]
-DEFAULT_GITHUB = "https://github.com/tanvi10-hub/brain-tumor-seg"
+DEFAULT_GITHUB = "https://github.com/OjasviBodhane/brain-tumor-finder"
 
 DESCRIPTION = """# Brain tumor finder for MRI scans
 

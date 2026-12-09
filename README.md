@@ -8,7 +8,7 @@ slice by slice, with an estimated size, entirely in your browser.
 Data: [LGG MRI Segmentation](https://www.kaggle.com/datasets/mateuszbuda/lgg-mri-segmentation)
 (Buda et al.): 110 patients, ~3,900 slices of 256×256, 3 channels (pre-contrast, FLAIR, post-contrast).
 
-**Live app:** https://tanvi10-hub.github.io/brain-tumor-seg/ (runs in your browser, nothing is uploaded)
+**Live app:** https://ojasvibodhane.github.io/brain-tumor-finder/ (runs in your browser, nothing is uploaded)
 
 ## Results
 
@@ -279,4 +279,4 @@ Synthetic tumors are trivially easy (Dice ≈ 0.99); never report those numbers.
 > splits, reaching 85% mean Dice on unseen patients (versus 34% for a FLAIR threshold baseline),
 > and deployed it as an in-browser app that reads hospital DICOM/NIfTI scans and outlines the tumor.
 
-App: https://tanvi10-hub.github.io/brain-tumor-seg/
+App: https://ojasvibodhane.github.io/brain-tumor-finder/
